@@ -2,6 +2,8 @@
 
 **AI Workflow Automation | Business Process Improvement | Enterprise Solution Delivery**
 
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ethan-maynor-0a1116105)
+
 I have eight years of experience designing and delivering enterprise technology solutions across large-scale government healthcare and human services programs. My background spans business process improvement, requirements analysis, functional solution design, systems integration, automation and cross-functional delivery.
 
 I'm applying that experience to AI workflow automation, building practical solutions that aim to reduce manual effort, improve decision-making and keep people in control of the decisions that matter.
